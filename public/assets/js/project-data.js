@@ -200,6 +200,21 @@ const portfolioCatalog = {
     "es": true,
     "en": false
   },
-  "localCertificates": []
+  "localCertificates": [
+    {
+      "title": {
+        "es": "Dise\u00f1o de Proyectos Web",
+        "en": "Web Project Design"
+      },
+      "url": "public/documents/certificates/Certificado%20Dise%C3%B1o%20de%20Proyectos%20Web.pdf"
+    },
+    {
+      "title": {
+        "es": "Fundamentos de Scrum",
+        "en": "Scrum Fundamentals"
+      },
+      "url": "public/documents/certificates/Certificado%20Funnd.%20de%20Scrum.pdf"
+    }
+  ]
 };
 portfolioContent.initialize(portfolioCatalog.sections);
