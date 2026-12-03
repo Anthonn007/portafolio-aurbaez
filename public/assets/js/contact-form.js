@@ -7,14 +7,14 @@
     es: {
       sending: 'Enviando mensaje…', sent: 'Gracias. Tu mensaje se envió.',
       invalid: 'Revisa los campos. Usa un teléfono de 7 a 15 dígitos.',
-      unavailable: 'El formulario no está disponible. Puedes intentar escribir por correo directo.',
+      unavailable: 'El formulario no está disponible.', // Puedes intentar escribir por correo directo.
       limit: 'Hay demasiados intentos. Inténtalo de nuevo en unos minutos.',
       delivery: 'No se pudo confirmar el envío. Tu mensaje sigue en el formulario.',
     },
     en: {
       sending: 'Sending your message…', sent: 'Thank you. Your message was sent.',
       invalid: 'Check your entries. Use a phone number with 7 to 15 digits.',
-      unavailable: 'The form is unavailable. You can try emailing directly.',
+      unavailable: 'The form is unavailable.', // You can try emailing directly.
       limit: 'Too many attempts. Please try again in a few minutes.',
       delivery: 'Delivery could not be confirmed. Your message is still in the form.',
     },

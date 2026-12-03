@@ -176,15 +176,15 @@ main { margin-left: var(--sidebar-width); }
 .service-contact { display: inline-flex; align-items: center; min-height: 44px; margin-top: 14px; font-size: .8rem; }
 
 .project-grid, .service-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; }
-.service-grid { gap: 16px; }
+.service-grid { grid-template-columns: repeat(auto-fill, min(100%, 280px)); grid-auto-rows: 1fr; justify-content: center; gap: 16px; max-width: 872px; margin-inline: auto; }
 .project-card { height: 100%; }
 .project-body { padding: 24px; }
 .service-cta { margin-top: 24px; }
 @media (min-width: 768px) {
-  .project-grid, .service-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (min-width: 1200px) {
-  .project-grid, .service-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .project-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
 .owner-link {
