@@ -191,8 +191,8 @@ const portfolioCatalog = {
         "en": "About me"
       },
       "body": {
-        "es": "Me especializo en construir interfaces web funcionales, atractivas y fáciles de utilizar. Disfruto transformar ideas en productos digitales útiles y mantener un código organizado y adaptable.\n\nMi enfoque está en el desarrollo frontend para crear soluciones funcionales para empresas y clientes.\n\n[Añade aquí tu experiencia real y los tipos de proyectos en los que has trabajado.]",
-        "en": "I focus on building practical, appealing and easy-to-use web interfaces. I enjoy turning ideas into useful digital products and keeping code organized and adaptable.\n\nI focus on frontend development to build useful websites for businesses and clients.\n\n[Add your real experience and the kinds of projects you have worked on here.]"
+        "es": "Me especializo en construir interfaces web funcionales, atractivas y fáciles de utilizar. Disfruto transformar ideas en productos digitales útiles y mantener un código organizado y adaptable.\n\nMi enfoque está en el desarrollo frontend para crear soluciones funcionales para empresas y clientes.\n\n",
+        "en": "I focus on building practical, appealing and easy-to-use web interfaces. I enjoy turning ideas into useful digital products and keeping code organized and adaptable.\n\nI focus on frontend development to build useful websites for businesses and clients.\n\n"
       }
     }
   },
