@@ -43,7 +43,7 @@
             </button>
         
             <div class="identity">
-                <img class="profile-photo profile-placeholder" src="public/assets/img/profile-placeholder.png" alt="Espacio para foto de perfil" data-en-alt="Profile photo placeholder" width="100" height="100">
+                <img class="profile-photo profile-placeholder" src="public/assets/img/profile-placeholder.png" alt="Foto de perfil" data-en-alt="Profile photo placeholder">
                 <p class="identity-name" data-en-text-0="Anthony Urbaez">Anthony Urbaez</p>
                 <p class="identity-role" data-en-text-0="Software Developer">Desarrollador de Software</p>
             </div>
@@ -83,7 +83,9 @@
                         <span class="hero-secondary">&amp; Web Developer<span class="hero-period">.</span></span>
                     </h1>
 
-                    <p class="lead" data-en-text-0="I develop modern, functional, and adaptable software solutions and web applications.">Desarrollo soluciones de software y aplicaciones web modernas, funcionales y adaptables.</p>
+                    <p class="lead" data-en-text-0="I develop modern, functional, and adaptable software solutions and web applications.">
+                        Desarrollo soluciones de software y aplicaciones web modernas, funcionales y adaptables.
+                    </p>
                     
                     <div class="hero-actions">
                         <a class="btn btn-brand" href="#proyectos" data-en-text-0="View projects ">Ver proyectos <span aria-hidden="true">↗</span></a>
@@ -107,24 +109,12 @@
 
                 <p data-en-text-0=""></p>
                 
-                <details class="resume-downloads">
-                    <summary class="btn btn-brand" data-en-text-0="Download CV">Descargar CV</summary>
-                    <ul id="resume-options">
-                        <li data-resume="es">
-                            <a href="public/documents/cv/curriculum-es.pdf" download="curriculum-es.pdf" hidden data-en-text-0="Spanish (PDF)">Español (PDF)</a>
-                            <span data-en-text-0="Spanish · Not available">Español · No disponible</span>
-                        </li>
-                        <li data-resume="en">
-                            <a href="public/documents/cv/curriculum-en.pdf" download="resume-en.pdf" hidden data-en-text-0="English (PDF)">Inglés (PDF)</a>
-                            <span data-en-text-0="English · Not available">Inglés · No disponible</span>
-                        </li>
-                    </ul>
-                </details>
+                <button id="resume-open" class="btn btn-brand resume-open" type="button" aria-haspopup="dialog" aria-controls="resume-dialog" data-en-text-0="Download CV" hidden>Descargar CV</button>
             <button id="certificates-open" class="btn btn-outline-secondary certificates-open" type="button" aria-haspopup="dialog" aria-controls="certificates-dialog" data-en-text-0="Certificates" hidden>Certificados</button>
             </section>
             
             <section id="habilidades" class="section" tabindex="-1" aria-labelledby="skills-title">
-                <p class="eyebrow" data-en-text-0="02 / TOOLS">HABILIDADES</p>
+                <p class="eyebrow" data-en-text-0="TOOLS">HABILIDADES</p>
                 <h2 id="skills-title" data-en-text-0="Technologies">Tecnologías</h2>
 
                 <div class="technology-groups">
@@ -234,7 +224,7 @@
             </section>
 
             <section id="proyectos" class="section" tabindex="-1" aria-labelledby="projects-title">
-                <p class="eyebrow" data-en-text-0="03 / WORK">TRABAJOS</p>
+                <p class="eyebrow" data-en-text-0="WORK">TRABAJOS</p>
                 <h2 id="projects-title" data-en-text-0="Selected projects">Proyectos</h2>
                 
                 <form id="project-filters" class="project-filters" aria-label="Filtrar proyectos" hidden data-en-aria-label="Filter projects">
@@ -249,10 +239,25 @@
                 <p id="project-empty" hidden data-en-text-0="There are no projects in this category. Try another filter.">No hay proyectos en esta categoría. Prueba con otro filtro.</p>
                 
                 <div id="project-grid" class="project-grid"></div>
+
+                <div class="btnMore">
+                    <button id="project-catalog-open" class="btn btn-outline-secondary" type="button" aria-haspopup="dialog" aria-controls="project-catalog-dialog" data-en-text-0="View all projects" hidden>Ver todos los proyectos</button>
+                </div>
+                
+                <dialog id="project-catalog-dialog" class="project-preview" aria-labelledby="project-catalog-title">
+                    <form method="dialog" class="project-preview-header">
+                        <h3 id="project-catalog-title" data-en-text-0="All projects">Todos los proyectos</h3>
+                        <button class="menu-button" autofocus data-en-text-0="Close">Cerrar</button>
+                    </form>
+
+                    <div class="project-preview-content">
+                        <form id="project-catalog-filters" class="project-filters" aria-label="Filtrar proyectos" data-en-aria-label="Filter projects"></form>
+                    </div>
+                </dialog>
             </section>
 
             <section id="servicios" class="section" tabindex="-1" aria-labelledby="services-title">
-                <p class="eyebrow" data-en-text-0="04 / COLLABORATION">COLABORACIÓN</p>
+                <p class="eyebrow" data-en-text-0="COLLABORATION">COLABORACIÓN</p>
                 <h2 id="services-title" data-en-text-0="How I can help">Cómo puedo ayudarte!</h2>
                 
                 <div class="service-grid">
@@ -281,7 +286,9 @@
                     <div>
                         <article class="service">
                             <h3 data-en-text-0="Backend development">Desarrollo backend</h3>
-                            <p data-en-text-0="APIs, databases and server-side logic for your website or application.">APIs, bases de datos y lógica del servidor para tu sitio web o aplicación.</p>
+                            <p data-en-text-0="APIs, databases and server-side logic for your website or application.">
+                                APIs, bases de datos y lógica del servidor para tu sitio web o aplicación.
+                            </p>
                             <a class="service-contact" href="#contacto" data-en-text-0="Discuss this service">
                                 Contactar sobre este servicio
                                 <span class="visually-hidden" data-en-text-0=": Backend development">: Desarrollo backend</span> ↗
@@ -292,7 +299,9 @@
                     <div>
                         <article class="service">
                             <h3 data-en-text-0="Application development">Desarrollo de aplicaciones</h3>
-                            <p data-en-text-0="Mobile and cross-platform applications designed around the tasks your users need to complete.">Aplicaciones móviles y multiplataforma diseñadas en torno a las tareas que necesitan realizar tus usuarios.</p>
+                            <p data-en-text-0="Mobile and cross-platform applications designed around the tasks your users need to complete.">
+                                Aplicaciones móviles y multiplataforma diseñadas en torno a las tareas que necesitan realizar tus usuarios.
+                            </p>
                             <a class="service-contact" href="#contacto" data-en-text-0="Discuss this service">
                                 Contactar sobre este servicio
                                 <span class="visually-hidden" data-en-text-0=": Application development">: Desarrollo de aplicaciones</span> ↗
@@ -345,11 +354,15 @@
                     </div>
                 </div>
 
-                <a class="btn btn-brand service-cta" href="#contacto" data-en-text-0="Request a quote ">Solicitar cotización <span aria-hidden="true">↗</span></a>
+                <div class="btnCotizacion">
+                    <a class="btn btn-brand service-cta" href="#contacto" data-en-text-0="Request a quote ">
+                        Solicitar cotización <span aria-hidden="true">↗</span>
+                    </a>
+                </div>
             </section>
 
             <section id="contacto" class="section contact-section" tabindex="-1" aria-labelledby="contact-title">
-                <p class="eyebrow" data-en-text-0="05 / CONTACT">CONTACTO</p>
+                <p class="eyebrow" data-en-text-0="CONTACT">CONTACTO</p>
                 <h2 id="contact-title" data-en-text-0="Let&#39;s build something together">¿Construimos algo juntos?</h2>
                 <p data-en-text-0="I&#39;m available for web projects and freelance collaborations.">Estoy disponible para proyectos web y colaboraciones freelance.</p>
                 
@@ -387,6 +400,24 @@
                 </form>
             </section>
         </main>
+        <dialog id="resume-dialog" class="project-preview" aria-labelledby="resume-heading">
+            <form method="dialog" class="project-preview-header">
+                <h2 id="resume-heading" data-en-text-0="Curriculum vitae">Currículum</h2>
+                <button class="menu-button" type="submit" data-en-text-0="Close" autofocus>Cerrar</button>
+            </form>
+            <div class="project-preview-content">
+                <ul id="resume-options" class="document-list">
+                    <li data-resume="es">
+                        <a href="public/documents/cv/curriculum-es.pdf" download="curriculum-es.pdf" hidden data-en-text-0="Spanish (PDF)">Español (PDF)</a>
+                        <span data-en-text-0="Spanish · Not available">Español · No disponible</span>
+                    </li>
+                    <li data-resume="en">
+                        <a href="public/documents/cv/curriculum-en.pdf" download="resume-en.pdf" hidden data-en-text-0="English (PDF)">Inglés (PDF)</a>
+                        <span data-en-text-0="English · Not available">Inglés · No disponible</span>
+                    </li>
+                </ul>
+            </div>
+        </dialog>
         <dialog id="certificates-dialog" class="project-preview" aria-labelledby="certificates-heading">
             <form method="dialog" class="project-preview-header">
                 <h2 id="certificates-heading" data-en-text-0="Certificates">Certificados</h2>
@@ -394,7 +425,7 @@
             </form>
             <div class="project-preview-content">
                 <p id="certificates-empty" data-en-text-0="No certificates have been published yet.">Aún no hay certificados publicados.</p>
-                <ul id="certificate-list" class="certificate-list" hidden></ul>
+                <ul id="certificate-list" class="document-list" hidden></ul>
             </div>
         </dialog>
     </body>
