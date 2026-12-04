@@ -5,7 +5,12 @@
   font-weight: 650;
 }
 
-.project-tech-icon { margin-inline-end: .45em; font: .75rem ui-monospace, monospace; }
+.project-tech-icon {
+  display: none;
+  margin-inline-end: .45em; 
+  font: .75rem ui-monospace, monospace;
+}
+
 .project-preview-button { align-self: center; padding: 6px 12px; font-size: inherit; cursor: pointer; }
 
 .project-preview {
@@ -40,7 +45,6 @@
 .project-preview-content .project-links { margin-top: 12px; }
 
 .project-card .project-sync-note { margin-top: 12px; }
-.project-details-content .project-readme { white-space: pre-wrap; }
 .project-tags li[data-source]:not([data-source="manual"]) { border-style: dashed; }
 
 .project-web { margin-top: 16px; overflow-wrap: anywhere; }

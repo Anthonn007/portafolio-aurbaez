@@ -5,11 +5,9 @@
   if (!grid) return;
   let language = document.documentElement.lang;
   const messages = { en: {
-    github: 'GitHub repository', missing: 'Repository details are unavailable. It may be private or may have moved.',
+    missing: 'Repository details are unavailable. It may be private or may have moved.',
     githubOffline: 'GitHub details could not be updated. Project links are still available.',
-    stale: 'Showing saved repository information.', readme: 'README excerpt', files: 'Repository files (sample)',
-    branch: 'Default branch', created: 'Created', updated: 'Last code update', topics: 'Topics', license: 'License',
-    distribution: 'Share of code by bytes counted by GitHub',
+    stale: 'Showing saved repository information.',
     dependency: 'Detected in dependencies', configuration: 'Detected in repository files',
     screenshot: 'Static preview', concept: 'Concept illustration', website: 'External website',
     repository: 'Repository only', unavailable: 'Preview unavailable', close: 'Close',
@@ -27,11 +25,9 @@
     siteFullscreen: 'Full screen', siteFullscreenError: 'Full screen is unavailable.',
     conceptNotice: 'This illustration represents a proposed project.',
   }, es: {
-    github: 'Repositorio en GitHub', missing: 'No hay datos públicos del repositorio. Puede ser privado o haber cambiado de dirección.',
+    missing: 'No hay datos públicos del repositorio. Puede ser privado o haber cambiado de dirección.',
     githubOffline: 'No se pudieron actualizar los datos de GitHub. Los enlaces del proyecto siguen disponibles.',
-    stale: 'Se muestra la información guardada del repositorio.', readme: 'Extracto del README', files: 'Archivos del repositorio (muestra)',
-    branch: 'Rama principal', created: 'Creación', updated: 'Última actualización del código', topics: 'Temas', license: 'Licencia',
-    distribution: 'Distribución del código por bytes contabilizados por GitHub',
+    stale: 'Se muestra la información guardada del repositorio.',
     dependency: 'Detectado en dependencias', configuration: 'Detectado en archivos del repositorio',
     screenshot: 'Vista estática', concept: 'Ilustración conceptual', website: 'Sitio externo',
     repository: 'Solo repositorio', unavailable: 'Vista previa no disponible', close: 'Cerrar',
@@ -187,7 +183,6 @@
       details.append(content);
       body.append(details);
     }
-    if (project.github) body.append(githubDetails(project.github));
     if (project.githubState) {
       body.append(node('p', 'small project-sync-note', labels[project.githubState]));
     }
@@ -196,38 +191,8 @@
     return item;
   }
 
-  function githubDetails(data) {
-    const details = node('details', 'project-details');
-    details.append(node('summary', '', labels.github));
-    const content = node('div', 'project-details-content');
-    const formatDate = value => {
-      const date = new Date(value || '');
-      return Number.isNaN(date.getTime()) ? '' : new Intl.DateTimeFormat(language, { dateStyle: 'medium' }).format(date);
-    };
-    for (const [label, value] of [
-      ['branch', data.branch], ['created', formatDate(data.created)], ['updated', formatDate(data.updated)],
-      ['license', data.license], ['topics', data.topics.join(', ')],
-    ]) {
-      if (value) content.append(node('h4', '', labels[label]), node('p', '', value));
-    }
-    for (const [label, entries] of [
-      ['distribution', data.languages.map(item => item.name + ' · ' + new Intl.NumberFormat(language, {
-        style: 'percent', maximumFractionDigits: 1,
-      }).format(item.percentage / 100))],
-      ['files', data.files],
-    ]) {
-      if (!entries.length) continue;
-      const list = node('ul');
-      for (const value of entries) list.append(node('li', '', value));
-      content.append(node('h4', '', labels[label]), list);
-    }
-    if (data.readme) content.append(node('h4', '', labels.readme), node('p', 'project-readme', data.readme));
-    details.append(content);
-    return details;
-  }
-
   function updateCard(item) {
-    const modal = document.querySelector('.project-preview[open]');
+    const modal = document.querySelector('.project-preview[open]:not(#project-catalog-dialog)');
     if (modal) {
       modal.addEventListener('close', () => updateCard(item), { once: true });
       return;

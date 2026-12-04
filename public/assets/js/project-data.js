@@ -1,40 +1,53 @@
 const portfolioCatalog = {
   "showExamples": true,
   "projects": [
-    {
-      // Cambia el identificador si agregas más proyectos. Usa minúsculas y guiones.
-      id: "mi-proyecto",
-
-      // Pega aquí la URL completa de GitHub.
-      repositoryUrl: "https://github.com/Anthonn007/LearningCode.git",
-
-      // Si tienes una web desplegada, quita los dos // y pega su enlace.
-      // websiteUrl: "",
-
-      // Opcionales. Si dejas el nombre vacío, se usa el del repositorio o el dominio.
-      name: { es: "", en: "" },
-      description: { es: "", en: "" },
-
-      // Opciones: frontend, backend, fullstack, mobile, other.
-      projectType: "frontend",
-
-      // Ejemplo: public/assets/img/projects/mi-proyecto.webp
-      image: "",
-      technologies: [],
-    },
     // {
-    //   "id": "mi-proyecto2",
-    //   "name": { "es": "Mi proyecto", "en": "My project" },
-    //   "description": {
-    //     "es": "Una breve descripción de lo que hace.",
-    //     "en": "A short description of what it does."
-    //   },
-    //   "repositoryUrl": "https://github.com/Anthonn007/LearningCode.git",
-    //   "websiteUrl": "https://tu-proyecto.netlify.app",
-    //   "projectType": "frontend",
-    //   "image": "public/assets/img/projects/mi-proyecto.webp",
-    //   "technologies": ["HTML", "CSS", "JavaScript"]
+    //   // Cambia el identificador si agregas más proyectos. Usa minúsculas y guiones.
+    //   id: "mi-proyecto",
+
+    //   // Pega aquí la URL completa de GitHub.
+    //   repositoryUrl: "https://github.com/Anthonn007/LearningCode.git",
+
+    //   // Si tienes una web desplegada, quita los dos // y pega su enlace.
+    //   // websiteUrl: "",
+
+    //   // Opcionales. Si dejas el nombre vacío, se usa el del repositorio o el dominio.
+    //   name: { es: "", en: "" },
+    //   description: { es: "", en: "" },
+
+    //   // Opciones: frontend, backend, fullstack, mobile, other.
+    //   projectType: "frontend",
+
+    //   // Ejemplo: public/assets/img/projects/mi-proyecto.webp
+    //   image: "",
+    //   technologies: [],
     // },
+    {
+      "id": "mi-proyecto1",
+      "name": { "es": "LearningCode", "en": "LearningCode" },
+      "description": {
+        "es": "Una breve descripción de lo que hace.",
+        "en": "A short description of what it does."
+      },
+      "repositoryUrl": "https://github.com/Anthonn007/LearningCode.git",
+      "websiteUrl": "#",
+      "projectType": "fullstack",
+      "image": "public/assets/img/projects/learning-code.png",
+      "technologies": ["HTML", "CSS", "JavaScript"]
+    },
+    {
+      "id": "mi-proyecto2",
+      "name": { "es": "Vista menu", "en": "View menu" },
+      "description": {
+        "es": "Una breve descripción de lo que hace.",
+        "en": "A short description of what it does."
+      },
+      "repositoryUrl": "https://github.com/Anthonn007/Practic-menu.git",
+      "websiteUrl": "https://roaring-starship-d7bc7d.netlify.app/",
+      "projectType": "frontend",
+      "image": "public/assets/img/projects/menu-view.png",
+      "technologies": ["HTML", "CSS", "JavaScript"]
+    },
   ],
   "sections": {
     "inicio": {
@@ -70,7 +83,7 @@ const portfolioCatalog = {
             "es": "Estructura semántica y contenido accesible.",
             "en": "Semantic structure and accessible conten"
           },
-          "icon": "</>"
+          // "icon": "</>"
         },
         {
           "title": {
@@ -81,7 +94,7 @@ const portfolioCatalog = {
             "es": "Diseños adaptables y estilos coherentes.",
             "en": "Responsive layouts and consistent styles."
           },
-          "icon": "{ }"
+          // "icon": "{ }"
         },
         {
           "title": {
@@ -92,7 +105,7 @@ const portfolioCatalog = {
             "es": "Interacciones y comportamiento de la interfaz.",
             "en": "Interface interactions and behavior."
           },
-          "icon": "JS"
+          // "icon": "JS"
         },
         {
           "title": {
@@ -103,7 +116,7 @@ const portfolioCatalog = {
             "es": "Lenguaje para desarrollar aplicaciones y servicios con .NET.",
             "en": "Language for building applications and services with .NET."
           },
-          "icon": "C#"
+          // "icon": "C#"
         },
         {
           "title": {
@@ -114,7 +127,7 @@ const portfolioCatalog = {
             "es": "Lenguaje para desarrollar aplicaciones multiplataforma.",
             "en": "Language for building cross-platform applications."
           },
-          "icon": "Dart"
+          // "icon": "Dart"
         },
         {
           "title": {
@@ -125,7 +138,7 @@ const portfolioCatalog = {
             "es": "Base de datos relacional de Microsoft para almacenar y consultar información.",
             "en": "Microsoft relational database for storing and querying data."
           },
-          "icon": "SQL"
+          // "icon": "SQL"
         },
         {
           "title": {
@@ -136,7 +149,7 @@ const portfolioCatalog = {
             "es": "Base de datos relacional para sitios web y aplicaciones.",
             "en": "Relational database for websites and applications."
           },
-          "icon": "MySQL"
+          // "icon": "MySQL"
         },
         {
           "title": {
@@ -147,7 +160,7 @@ const portfolioCatalog = {
             "es": "Framework para crear interfaces para móviles, web y escritorio.",
             "en": "Framework for building mobile, web and desktop interfaces."
           },
-          "icon": "FL"
+          // "icon": "FL"
         },
         {
           "title": {
@@ -158,7 +171,7 @@ const portfolioCatalog = {
             "es": "Lenguaje del lado del servidor para crear sitios web dinámicos y APIs.",
             "en": "Server-side language for building dynamic websites and APIs."
           },
-          "icon": "PHP"
+          // "icon": "PHP"
         },
         {
           "title": {
@@ -169,7 +182,7 @@ const portfolioCatalog = {
             "es": "Entorno de ejecución de JavaScript para crear servidores, APIs y herramientas de línea de comandos.",
             "en": "JavaScript runtime for building servers, APIs and command-line tools."
           },
-          "icon": "Node"
+          // "icon": "Node"
         },
         {
           "title": {

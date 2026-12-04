@@ -109,19 +109,7 @@
 
                 <p data-en-text-0=""></p>
                 
-                <details class="resume-downloads">
-                    <summary class="btn btn-brand" data-en-text-0="Download CV">Descargar CV</summary>
-                    <ul id="resume-options">
-                        <li data-resume="es">
-                            <a href="public/documents/cv/curriculum-es.pdf" download="curriculum-es.pdf" hidden data-en-text-0="Spanish (PDF)">Español (PDF)</a>
-                            <span data-en-text-0="Spanish · Not available">Español · No disponible</span>
-                        </li>
-                        <li data-resume="en">
-                            <a href="public/documents/cv/curriculum-en.pdf" download="resume-en.pdf" hidden data-en-text-0="English (PDF)">Inglés (PDF)</a>
-                            <span data-en-text-0="English · Not available">Inglés · No disponible</span>
-                        </li>
-                    </ul>
-                </details>
+                <button id="resume-open" class="btn btn-brand resume-open" type="button" aria-haspopup="dialog" aria-controls="resume-dialog" data-en-text-0="Download CV" hidden>Descargar CV</button>
             <button id="certificates-open" class="btn btn-outline-secondary certificates-open" type="button" aria-haspopup="dialog" aria-controls="certificates-dialog" data-en-text-0="Certificates" hidden>Certificados</button>
             </section>
             
@@ -251,6 +239,21 @@
                 <p id="project-empty" hidden data-en-text-0="There are no projects in this category. Try another filter.">No hay proyectos en esta categoría. Prueba con otro filtro.</p>
                 
                 <div id="project-grid" class="project-grid"></div>
+
+                <div class="btnMore">
+                    <button id="project-catalog-open" class="btn btn-outline-secondary" type="button" aria-haspopup="dialog" aria-controls="project-catalog-dialog" data-en-text-0="View all projects" hidden>Ver todos los proyectos</button>
+                </div>
+                
+                <dialog id="project-catalog-dialog" class="project-preview" aria-labelledby="project-catalog-title">
+                    <form method="dialog" class="project-preview-header">
+                        <h3 id="project-catalog-title" data-en-text-0="All projects">Todos los proyectos</h3>
+                        <button class="menu-button" autofocus data-en-text-0="Close">Cerrar</button>
+                    </form>
+
+                    <div class="project-preview-content">
+                        <form id="project-catalog-filters" class="project-filters" aria-label="Filtrar proyectos" data-en-aria-label="Filter projects"></form>
+                    </div>
+                </dialog>
             </section>
 
             <section id="servicios" class="section" tabindex="-1" aria-labelledby="services-title">
@@ -351,7 +354,11 @@
                     </div>
                 </div>
 
-                <a class="btn btn-brand service-cta" href="#contacto" data-en-text-0="Request a quote ">Solicitar cotización <span aria-hidden="true">↗</span></a>
+                <div class="btnCotizacion">
+                    <a class="btn btn-brand service-cta" href="#contacto" data-en-text-0="Request a quote ">
+                        Solicitar cotización <span aria-hidden="true">↗</span>
+                    </a>
+                </div>
             </section>
 
             <section id="contacto" class="section contact-section" tabindex="-1" aria-labelledby="contact-title">
@@ -393,6 +400,24 @@
                 </form>
             </section>
         </main>
+        <dialog id="resume-dialog" class="project-preview" aria-labelledby="resume-heading">
+            <form method="dialog" class="project-preview-header">
+                <h2 id="resume-heading" data-en-text-0="Curriculum vitae">Currículum</h2>
+                <button class="menu-button" type="submit" data-en-text-0="Close" autofocus>Cerrar</button>
+            </form>
+            <div class="project-preview-content">
+                <ul id="resume-options" class="document-list">
+                    <li data-resume="es">
+                        <a href="public/documents/cv/curriculum-es.pdf" download="curriculum-es.pdf" hidden data-en-text-0="Spanish (PDF)">Español (PDF)</a>
+                        <span data-en-text-0="Spanish · Not available">Español · No disponible</span>
+                    </li>
+                    <li data-resume="en">
+                        <a href="public/documents/cv/curriculum-en.pdf" download="resume-en.pdf" hidden data-en-text-0="English (PDF)">Inglés (PDF)</a>
+                        <span data-en-text-0="English · Not available">Inglés · No disponible</span>
+                    </li>
+                </ul>
+            </div>
+        </dialog>
         <dialog id="certificates-dialog" class="project-preview" aria-labelledby="certificates-heading">
             <form method="dialog" class="project-preview-header">
                 <h2 id="certificates-heading" data-en-text-0="Certificates">Certificados</h2>
@@ -400,7 +425,7 @@
             </form>
             <div class="project-preview-content">
                 <p id="certificates-empty" data-en-text-0="No certificates have been published yet.">Aún no hay certificados publicados.</p>
-                <ul id="certificate-list" class="certificate-list" hidden></ul>
+                <ul id="certificate-list" class="document-list" hidden></ul>
             </div>
         </dialog>
     </body>
