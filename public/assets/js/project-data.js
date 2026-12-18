@@ -211,7 +211,7 @@ const portfolioCatalog = {
   },
   "resumes": {
     "es": true,
-    "en": false
+    "en": true
   },
   "localCertificates": [
     {
