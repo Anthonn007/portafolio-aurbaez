@@ -118,7 +118,15 @@ small, .small { font-size: .875em; }
 
 .profile-photo { object-fit: cover; }
 .profile-placeholder { border-style: dashed; }
-.identity-name { color: var(--text); font-weight: 650; font-size: 1.15rem; margin: 20px 0 2px; overflow-wrap: anywhere; }
+
+.identity-name {
+  color: var(--text); 
+  font-weight: 650; 
+  font-size: 1.15rem; 
+  margin: 20px 0 2px; 
+  overflow-wrap: anywhere;
+}
+
 .identity-role { font-size: .83rem; margin: 0; }
 nav { display: grid; gap: 5px; margin: 36px 0; }
 
@@ -171,7 +179,16 @@ nav a.active { font-weight: 650; }
 }
 
 .hero-content { padding: 80px 0; margin: auto 0; animation: enter .6s ease-out both; }
-.hero h1 { font-size: clamp(2.5rem, 5.1vw, 5.7rem); line-height: 1.07; font-weight: 550; letter-spacing: -.065em; overflow-wrap: break-word; margin-bottom: 28px; }
+
+.hero h1 {
+  font-size: clamp(2.5rem, 5.1vw, 5.7rem); 
+  line-height: 1.07; 
+  font-weight: 550; 
+  letter-spacing: -.065em; 
+  overflow-wrap: break-word; 
+  margin-bottom: 28px; 
+}
+
 .hero-secondary { display: block; color: var(--muted); }
 .hero-period { color: var(--text); }
 .lead { font-size: clamp(1rem, 1.5vw, 1.18rem); max-width: 540px; font-weight: 400; }
