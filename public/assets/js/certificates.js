@@ -5,6 +5,7 @@
   const open = document.getElementById('certificates-open');
   const list = document.getElementById('certificate-list');
   const empty = document.getElementById('certificates-empty');
+
   if (!dialog || typeof dialog.showModal !== 'function') return;
 
   function render() {
@@ -18,11 +19,13 @@
       const title = document.createElement('h3');
       title.textContent = certificate.title[language] || certificate.title.es || certificate.title.en;
       item.append(title);
+      
       if (certificate.issuer) {
         const issuer = document.createElement('p');
         issuer.textContent = certificate.issuer;
         item.append(issuer);
       }
+
       if (certificate.url) {
         const link = document.createElement('a');
         link.href = certificate.url;

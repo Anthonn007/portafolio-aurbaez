@@ -33,7 +33,7 @@ const portfolioCatalog = {
       "websiteUrl": "#",
       "projectType": "fullstack",
       "image": "public/assets/img/projects/learning-code.png",
-      "technologies": ["HTML", "CSS", "JavaScript"]
+      "technologies": []
     },
     {
       "id": "mi-proyecto2",
@@ -46,7 +46,46 @@ const portfolioCatalog = {
       "websiteUrl": "https://roaring-starship-d7bc7d.netlify.app/",
       "projectType": "frontend",
       "image": "public/assets/img/projects/menu-view.png",
-      "technologies": ["HTML", "CSS", "JavaScript"]
+      "technologies": []
+    },
+    {
+      "id": "mi-proyecto3",
+      "name": { "es": "Ocupado2", "en": "Ocupad2" },
+      "description": {
+        "es": "Es una aplicación para publicar ofertas de trabajo.",
+        "en": "It is an application for posting job offers."
+      },
+      "repositoryUrl": "https://github.com/Anthonn007/Ocupa2.git",
+      "websiteUrl": "#",
+      "projectType": "mobile",
+      "image": "public/assets/img/projects/catalog.svg",
+      "technologies": []
+    },
+    {
+      "id": "mi-proyecto4",
+      "name": { "es": "MiniStore", "en": "MiniStore" },
+      "description": {
+        "es": "Simulacion de tienda virtual",
+        "en": "Virtual store simulation."
+      },
+      "repositoryUrl": "https://github.com/Anthonn007/MiniStore.git",
+      "websiteUrl": "#",
+      "projectType": "fullstack",
+      "image": "public/assets/img/projects/catalog.svg",
+      "technologies": []
+    },
+    {
+      "id": "mi-proyecto5",
+      "name": { "es": "Bloc de notas", "en": "Notebook" },
+      "description": {
+        "es": "Bloc de notas.",
+        "en": "Notebook."
+      },
+      "repositoryUrl": "https://github.com/Anthonn007/bloc-nota-web.git",
+      "websiteUrl": "https://anthonn007.github.io/bloc-nota-web/",
+      "projectType": "frontend",
+      "image": "public/assets/img/projects/bloc-nota.png",
+      "technologies": []
     },
   ],
   "sections": {
@@ -219,14 +258,28 @@ const portfolioCatalog = {
         "es": "Dise\u00f1o de Proyectos Web",
         "en": "Web Project Design"
       },
-      "url": "public/documents/certificates/Certificado%20Dise%C3%B1o%20de%20Proyectos%20Web.pdf"
+      "url": "public/documents/certificates/Certificado-Dis-Proyectos-Web.pdf"
     },
     {
       "title": {
         "es": "Fundamentos de Scrum",
         "en": "Scrum Fundamentals"
       },
-      "url": "public/documents/certificates/Certificado%20Funnd.%20de%20Scrum.pdf"
+      "url": "public/documents/certificates/Certificado-Fundamentos-de-Scrum.pdf"
+    },
+    {
+      "title": {
+        "es": "Dise\u00f1o de Pagínas Web",
+        "en": "Web Page Design"
+      },
+      "url": "public/documents/certificates/Certificado-Dis-Paginas-Web.pdf"
+    },
+    {
+      "title": {
+        "es": "Programas de Office",
+        "en": "Office Programs"
+      },
+      "url": "public/documents/certificates/Certificado-Programas-de-Office.pdf"
     }
   ]
 };
